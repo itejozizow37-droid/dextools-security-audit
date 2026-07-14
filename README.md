@@ -1,5 +1,17 @@
 # DEXTools Security Audit — External Penetration Test Report
 
+> **Author:** Independent Security Researcher  
+> **Focus:** Web3 Wallet Authentication, DeFi Protocol Security, Supply Chain Attack Surface  
+> **Tags:** `pentest` `blockchain` `solana` `web3-security` `defi` `wallet-auth` `JWT` `supply-chain`
+
+---
+
+## About This Report
+
+Black-box assessment of a DeFi analytics platform serving 10M+ monthly users. Discovered and reproduced a **full account takeover + fund extraction chain** through wallet signature replay, TOTP/2FA self-activation bypass, and undocumented internal wallet transfer API. All findings validated with on-chain evidence. Report includes detailed attack chain, root cause analysis, and prioritized remediation roadmap.
+
+---
+
 **Report ID:** DA-2026-001
 **Assessment Date:** 2026-07-09 to 2026-07-11
 **Severity Classification:** Critical / High / Medium / Low / Info
